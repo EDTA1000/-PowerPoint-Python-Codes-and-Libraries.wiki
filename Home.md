@@ -1,15 +1,12 @@
 Welcome to the -PowerPoint-Python-Codes-and-Libraries wiki!
 ![a](https://github.com/user-attachments/assets/a9b08230-e594-467b-98c3-dab769d841b0)
+[little_project.pptx](https://github.com/user-attachments/files/21502959/little_project.pptx)
 <!DOCTYPE html>
 <html lang="fa">
 <head>
  <meta charset="UTF-8">
  <meta name="description" content="پاورپوینت کدها و کتابخانه های پایتونPowerPoint Python Codes and Libraries">
  <meta name="keywords" content="پاورپوینت کدها و کتابخانه های پایتونPowerPoint Python Codes and Libraries">
-  .download-btn:hover {
-   background-color: #ffaa00;
-  }
-</style>
 </head>
 <body>
  <div class="container">
