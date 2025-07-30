@@ -14,4 +14,4 @@ Welcome to the -PowerPoint-Python-Codes-and-Libraries wiki!
  <p><strong>دانلود ابر پاورپوینت:Download PowerPoint:</strong></p>
 </body>
 </html>
-[little_project.pptx](https://github.com/user-attachments/files/21502959/little_project.pptx)
+[little_project.pptx](https://github.com/user-attachments/files/21503074/little_project.pptx)
