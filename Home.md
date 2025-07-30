@@ -6,34 +6,6 @@ Welcome to the -PowerPoint-Python-Codes-and-Libraries wiki!
  <meta charset="UTF-8">
  <meta name="description" content="پاورپوینت کدها و کتابخانه های پایتونPowerPoint Python Codes and Libraries">
  <meta name="keywords" content="پاورپوینت کدها و کتابخانه های پایتونPowerPoint Python Codes and Libraries">
- <title>پاورپوینت کدها و کتابخانه های پایتونPowerPoint Python Codes and Libraries</title>
-<style>
- body{
-  background-image: url("a.JPG");
-  background-size: cover;
-  background-position: center;
-  background-repeat: no-repeat;
-  font-family: sans-serif;
-  padding: 20px;
-  color: white;
-  text-shadow: 1px 1px 1px black;
-  }
- .container: {
-  background-color: rgba(0, 0, 0, 0.6);
-  padding: 20px;
-[little_project.pptx](https://github.com/user-attachments/files/21502853/little_project.pptx)
-  border-radius: 20px;
-  max-width:1400px;
-  margin: auto;
-  }
-  .download-btn {
-   display: inline-block;
-   padding: 1px 20px;
-   text-decoration: none;
-   font-weight:bold;
-   border-radius: 10px;
-   margin-top: 1px;
-  }
   .download-btn:hover {
    background-color: #ffaa00;
   }
